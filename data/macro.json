@@ -14,11 +14,11 @@
     "core_pce_price_index": "PCEPILFE"
   },
   "employment": {
-    "period": "2026-10",
-    "unemployment_rate": 4.1,
+    "period": "2026-11",
+    "unemployment_rate": 4.0,
     "unemployment_change_pp": -0.1,
-    "payroll_change_thousands": 165,
-    "payroll_3m_average_thousands": 137
+    "payroll_change_thousands": -6,
+    "payroll_3m_average_thousands": 47
   },
   "inflation": {
     "cpi": {
@@ -54,11 +54,6 @@
   },
   "history": {
     "employment": [
-      {
-        "period": "2021-11",
-        "unemployment": 4.1,
-        "payroll_change_thousands": 658
-      },
       {
         "period": "2021-12",
         "unemployment": 3.9,
@@ -342,12 +337,17 @@
       {
         "period": "2026-09",
         "unemployment": 4.2,
-        "payroll_change_thousands": 60
+        "payroll_change_thousands": 3
       },
       {
         "period": "2026-10",
         "unemployment": 4.1,
-        "payroll_change_thousands": 165
+        "payroll_change_thousands": 144
+      },
+      {
+        "period": "2026-11",
+        "unemployment": 4.0,
+        "payroll_change_thousands": -6
       }
     ],
     "inflation": [
