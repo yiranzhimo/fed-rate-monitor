@@ -3790,7 +3790,7 @@
       "start_date": "2027-03-16",
       "end_date": "2027-03-17",
       "date_label": "16-17",
-      "has_sep": false,
+      "has_sep": true,
       "is_notation_vote": false,
       "minutes_release_date": null,
       "documents": {}
@@ -3814,7 +3814,7 @@
       "start_date": "2027-06-08",
       "end_date": "2027-06-09",
       "date_label": "8-9",
-      "has_sep": false,
+      "has_sep": true,
       "is_notation_vote": false,
       "minutes_release_date": null,
       "documents": {}
@@ -3838,7 +3838,7 @@
       "start_date": "2027-09-14",
       "end_date": "2027-09-15",
       "date_label": "14-15",
-      "has_sep": false,
+      "has_sep": true,
       "is_notation_vote": false,
       "minutes_release_date": null,
       "documents": {}
@@ -3862,7 +3862,7 @@
       "start_date": "2027-11-16",
       "end_date": "2027-11-17",
       "date_label": "16-17",
-      "has_sep": false,
+      "has_sep": true,
       "is_notation_vote": false,
       "minutes_release_date": null,
       "documents": {}

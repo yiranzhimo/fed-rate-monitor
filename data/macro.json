@@ -23,21 +23,15 @@
   "inflation": {
     "cpi": {
       "series": "CPIAUCSL",
-      "period": "2026-10",
-      "yoy": null,
-      "mom": 0.4,
-      "missing_comparison_periods": {
-        "yoy": "2025-10"
-      }
+      "period": "2026-11",
+      "yoy": 3.7,
+      "mom": -0.1
     },
     "core_cpi": {
       "series": "CPILFESL",
-      "period": "2026-10",
-      "yoy": null,
-      "mom": 0.3,
-      "missing_comparison_periods": {
-        "yoy": "2025-10"
-      }
+      "period": "2026-11",
+      "yoy": 2.9,
+      "mom": 0.2
     },
     "pce": {
       "series": "PCEPI",
@@ -351,13 +345,6 @@
       }
     ],
     "inflation": [
-      {
-        "period": "2021-11",
-        "cpi": 6.9,
-        "core_cpi": 5.0,
-        "pce": 5.9,
-        "core_pce": 4.8
-      },
       {
         "period": "2021-12",
         "cpi": 7.2,
@@ -766,6 +753,11 @@
         "period": "2026-10",
         "pce": 3.8,
         "core_pce": 3.3
+      },
+      {
+        "period": "2026-11",
+        "cpi": 3.7,
+        "core_cpi": 2.9
       }
     ]
   },
