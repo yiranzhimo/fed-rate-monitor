@@ -3704,10 +3704,15 @@
         "projections_html": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
       },
       "outcome": {
-        "status": "pending_confirmation",
-        "action": "pending",
-        "summary": "政策声明已发布，目标利率结果等待官方序列确认。",
+        "status": "confirmed",
+        "action": "hike",
+        "delta_bps": 25,
+        "lower": 4.0,
+        "upper": 4.25,
+        "effective_date": "2026-12-10",
+        "summary": "加息 25 个基点，目标区间调整至 4.00%–4.25%；发布经济预测（SEP）。",
         "statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "rate_source": "https://api.stlouisfed.org/fred/series/observations",
         "macro_snapshot": {
           "unemployment": {
             "period": "2026-11",

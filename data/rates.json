@@ -7,21 +7,21 @@
     "effective_rate": "DFF"
   },
   "current": {
-    "as_of": "2026-12-09",
-    "upper": 4.0,
-    "lower": 3.75,
-    "midpoint": 3.875,
+    "as_of": "2026-12-11",
+    "upper": 4.25,
+    "lower": 4.0,
+    "midpoint": 4.125,
     "regime": "target_range"
   },
   "effective_rate": {
-    "as_of": "2026-12-09",
-    "value": 3.89
+    "as_of": "2026-12-10",
+    "value": 4.14
   },
   "latest_change": {
-    "effective_date": "2026-09-17",
-    "upper": 4.0,
-    "lower": 3.75,
-    "midpoint": 3.875,
+    "effective_date": "2026-12-10",
+    "upper": 4.25,
+    "lower": 4.0,
+    "midpoint": 4.125,
     "regime": "target_range",
     "delta_bps": 25,
     "decision": "hike"
@@ -1697,6 +1697,15 @@
       "upper": 4.0,
       "lower": 3.75,
       "midpoint": 3.875,
+      "regime": "target_range",
+      "delta_bps": 25,
+      "decision": "hike"
+    },
+    {
+      "effective_date": "2026-12-10",
+      "upper": 4.25,
+      "lower": 4.0,
+      "midpoint": 4.125,
       "regime": "target_range",
       "delta_bps": 25,
       "decision": "hike"
