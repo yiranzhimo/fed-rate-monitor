@@ -35,15 +35,15 @@
     },
     "pce": {
       "series": "PCEPI",
-      "period": "2026-10",
+      "period": "2026-11",
       "yoy": 3.8,
-      "mom": 0.3
+      "mom": 0.1
     },
     "core_pce": {
       "series": "PCEPILFE",
-      "period": "2026-10",
-      "yoy": 3.3,
-      "mom": 0.3
+      "period": "2026-11",
+      "yoy": 3.4,
+      "mom": 0.2
     }
   },
   "history": {
@@ -740,24 +740,26 @@
         "cpi": 3.4,
         "core_cpi": 2.4,
         "pce": 3.5,
-        "core_pce": 3.0
+        "core_pce": 3.1
       },
       {
         "period": "2026-09",
         "cpi": 3.7,
         "core_cpi": 2.6,
         "pce": 3.7,
-        "core_pce": 3.1
+        "core_pce": 3.2
       },
       {
         "period": "2026-10",
-        "pce": 3.8,
+        "pce": 3.9,
         "core_pce": 3.3
       },
       {
         "period": "2026-11",
         "cpi": 3.7,
-        "core_cpi": 2.9
+        "core_cpi": 2.9,
+        "pce": 3.8,
+        "core_pce": 3.4
       }
     ]
   },

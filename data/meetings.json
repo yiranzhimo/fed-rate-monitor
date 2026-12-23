@@ -3567,7 +3567,7 @@
           },
           "core_pce_3m_annualized": {
             "period": "2026-07",
-            "value": 2.3,
+            "value": 2.4,
             "series": "PCEPILFE"
           },
           "payrolls_3m_average": {
@@ -3578,8 +3578,8 @@
           "method": "conservative_release_lag_current_vintage",
           "source": "https://api.stlouisfed.org/fred/series/observations",
           "employment_summary": "就业：失业率 4.1%（2026-08）；非农近3个月月均新增 6.9万。",
-          "inflation_summary": "通胀：PCE 同比 3.4%、核心 PCE 同比 3.0%；核心 PCE 近3个月年化 2.3%（2026-07）。",
-          "summary": "就业：失业率 4.1%（2026-08）；非农近3个月月均新增 6.9万。 通胀：PCE 同比 3.4%、核心 PCE 同比 3.0%；核心 PCE 近3个月年化 2.3%（2026-07）。"
+          "inflation_summary": "通胀：PCE 同比 3.4%、核心 PCE 同比 3.0%；核心 PCE 近3个月年化 2.4%（2026-07）。",
+          "summary": "就业：失业率 4.1%（2026-08）；非农近3个月月均新增 6.9万。 通胀：PCE 同比 3.4%、核心 PCE 同比 3.0%；核心 PCE 近3个月年化 2.4%（2026-07）。"
         },
         "vote": {
           "support_count": 12,
@@ -3652,7 +3652,7 @@
           },
           "core_pce_yoy": {
             "period": "2026-08",
-            "value": 3.0,
+            "value": 3.1,
             "series": "PCEPILFE"
           },
           "core_pce_3m_annualized": {
@@ -3668,8 +3668,8 @@
           "method": "conservative_release_lag_current_vintage",
           "source": "https://api.stlouisfed.org/fred/series/observations",
           "employment_summary": "就业：失业率 4.2%（2026-09）；非农近3个月月均新增 6.0万。",
-          "inflation_summary": "通胀：PCE 同比 3.5%、核心 PCE 同比 3.0%；核心 PCE 近3个月年化 2.2%（2026-08）。",
-          "summary": "就业：失业率 4.2%（2026-09）；非农近3个月月均新增 6.0万。 通胀：PCE 同比 3.5%、核心 PCE 同比 3.0%；核心 PCE 近3个月年化 2.2%（2026-08）。"
+          "inflation_summary": "通胀：PCE 同比 3.5%、核心 PCE 同比 3.1%；核心 PCE 近3个月年化 2.2%（2026-08）。",
+          "summary": "就业：失业率 4.2%（2026-09）；非农近3个月月均新增 6.0万。 通胀：PCE 同比 3.5%、核心 PCE 同比 3.1%；核心 PCE 近3个月年化 2.2%（2026-08）。"
         },
         "vote": {
           "support_count": 10,
@@ -3721,7 +3721,7 @@
           },
           "pce_yoy": {
             "period": "2026-10",
-            "value": 3.8,
+            "value": 3.9,
             "series": "PCEPI"
           },
           "core_pce_yoy": {
@@ -3731,7 +3731,7 @@
           },
           "core_pce_3m_annualized": {
             "period": "2026-10",
-            "value": 3.6,
+            "value": 3.8,
             "series": "PCEPILFE"
           },
           "payrolls_3m_average": {
@@ -3742,8 +3742,8 @@
           "method": "conservative_release_lag_current_vintage",
           "source": "https://api.stlouisfed.org/fred/series/observations",
           "employment_summary": "就业：失业率 4.0%（2026-11）；非农近3个月月均新增 4.7万。",
-          "inflation_summary": "通胀：PCE 同比 3.8%、核心 PCE 同比 3.3%；核心 PCE 近3个月年化 3.6%（2026-10）。",
-          "summary": "就业：失业率 4.0%（2026-11）；非农近3个月月均新增 4.7万。 通胀：PCE 同比 3.8%、核心 PCE 同比 3.3%；核心 PCE 近3个月年化 3.6%（2026-10）。"
+          "inflation_summary": "通胀：PCE 同比 3.9%、核心 PCE 同比 3.3%；核心 PCE 近3个月年化 3.8%（2026-10）。",
+          "summary": "就业：失业率 4.0%（2026-11）；非农近3个月月均新增 4.7万。 通胀：PCE 同比 3.9%、核心 PCE 同比 3.3%；核心 PCE 近3个月年化 3.8%（2026-10）。"
         },
         "vote": {
           "support_count": 12,
