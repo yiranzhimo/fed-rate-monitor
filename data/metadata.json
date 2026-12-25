@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:53:46Z",
+  "updated_at": "2026-12-25T14:51:39Z",
   "calendar_source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "rates_source": "https://api.stlouisfed.org/fred/series/observations",
   "macro_source": "https://api.stlouisfed.org/fred/series/observations",
